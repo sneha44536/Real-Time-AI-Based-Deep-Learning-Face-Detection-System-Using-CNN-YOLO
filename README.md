@@ -32,7 +32,6 @@ Initially, the project was developed using traditional OpenCV Deep Neural Networ
 To overcome these challenges, the system was upgraded using the YOLOv8 Deep Learning model.
 
 ## Improvements Achieved Using YOLOv8
-
 - Faster real-time detection
 - Improved long-distance person detection
 - Better small-object and small-person detection
